@@ -208,7 +208,25 @@
     "20260917:shopify-sms-double-opt-in",
     "20260917:summary-of-recent-sdk-features-and-fixes",
     "20260917:usage-alerts",
-    "20260917:whatsapp-carousel-messages-api-sending"
+    "20260917:whatsapp-carousel-messages-api-sending",
+    "20261015:agentic-standards",
+    "20261015:apex-proxying-for-new-custom-domains",
+    "20261015:bidease-message-orchestration-retargeting",
+    "20261015:brazeai-decisioning-studio-go",
+    "20261015:content-optimizer",
+    "20261015:email-nps-survey-block",
+    "20261015:google-dv360-canvas-audience-sync",
+    "20261015:industry-benchmarks-dashboard",
+    "20261015:intelligent-ip-warming",
+    "20261015:ip-based-bot-click-filtering",
+    "20261015:message-prioritization",
+    "20261015:messaging-observability",
+    "20261015:real-time-updates-for-content-cards",
+    "20261015:sdk-breaking-updates",
+    "20261015:shopify-historical-backfill-updates",
+    "20261015:summary-of-recent-sdk-features-and-fixes",
+    "20261015:teams-support-for-catalogs",
+    "20261015:web-targeting-for-banners"
   ],
   "baselined": true
 }
